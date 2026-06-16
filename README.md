@@ -8,6 +8,8 @@
 
 **Quality:** W3C HTML validation passed on all pages · Lighthouse accessibility score 100% (desktop & mobile)
 
+📄 **[View Full Project Report](docs/report.pdf)**
+
 ## Running the Project
 
 ### 1. Start the Backend Server
