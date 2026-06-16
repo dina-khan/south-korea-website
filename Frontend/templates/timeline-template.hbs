@@ -1,0 +1,70 @@
+{{!-- START OF CODE I WROTE MYSELF --}}
+<section id="timelinePage">
+
+  {{!-- Section heading --}}
+  <h2>
+    {{!-- Calender icon --}}
+    &#128197; 
+    {{!-- Displaying the title from the JSON timeline data object --}}
+    {{title}}
+  </h2>
+
+  {{!-- Displaying the introduction from the JSON timeline data object --}}
+  <p>{{introduction}}</p>
+
+{{!-- END OF CODE I WROTE MYSELF --}}
+
+{{!-- START OF CODE DIV STRUCTURE INSPIRED FROM
+  !-- https://www.youtube.com/watch?v=gzXyRa7jwk4 --}}
+  
+  {{!-- Wrapping timeline years, next and previous buttons within 
+    !-- flexContainer to place them horizontally --}}
+  <div class="flexContainer">
+
+    {{!-- Back button --}}
+    <button id="timelineBackButton">Back</button>
+
+    {{!-- Wrapping the timeline years within 'scroll', 
+    !-- so years can scroll horizontally --}}
+    <div class="scroll">
+
+{{!-- END OF CODE DIV STRUCTURE INSPIRED FROM
+!-- https://www.youtube.com/watch?v=gzXyRa7jwk4 --}}
+
+
+{{!-- START OF CODE I WROTE MYSELF --}}
+
+      {{!-- Iterating over each event from the JSON timeline data
+        !-- tp display the a year div for each --}}
+      {{#each events}}
+
+        {{!-- Setting the id of the individual year div to the current  index of 'events' array.
+          !-- This index id will be used in script.js event listeners for next/back buttons,
+          !-- to highlight the selected year --}}
+        <div class="year" id="{{@index}}">
+
+          {{!-- Displaying the year for indiviadual event from JSON timeline data --}}
+          {{this.year}}
+          
+        </div>
+
+      {{/each}}
+
+    </div>
+
+    {{!-- Next button --}}
+    <button id="timelineNextButton">Next</button>
+    
+  </div>
+
+  {{!-- Container which will display the timeline event description --}}
+  <div id="eventDescription"></div>
+  {{!-- Container which will display the timeline event image --}}
+  <div id="eventImage"></div>
+
+  {{!-- Note: The innerHTML contents of the event description and image containers
+    !-- are set according to the selected event index in script.js --}}
+  
+</section>
+
+{{!-- END OF CODE I WROTE MYSELF --}}

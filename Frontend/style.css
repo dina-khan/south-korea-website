@@ -1,0 +1,381 @@
+/*************************************************************/
+/*                         GENERAL                           */
+/*************************************************************/
+
+/** START OF CODE I WROTE MYSELF */
+
+/* General styles */
+body {
+  font-family:'Courier New';
+  margin:0;
+  text-align: center;
+}
+
+/* Styling header and footer */
+header, footer {
+  background-color:firebrick;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  min-height: 200px;
+}
+
+/* Styling links and buttons */
+a, button {
+  margin:10px;
+  padding:10px;
+  align-content: center;
+  font-family:'Segoe UI';
+  font-weight: bolder;
+  border-radius: 10px;
+  border-style: double;
+  border-width: thick;
+  border-color: darkblue;
+  background-color: white;
+  color:darkblue;
+  cursor:pointer;
+}
+
+/* Colouring links when the mouse hovers over them */
+a :hover{
+  background-color: darkblue;
+  border-color:white;
+  color:white;
+}
+
+/* Section sections (which display page templates) */
+section {
+  padding:20px;
+}
+
+/** END OF CODE I WROTE MYSELF */
+
+/*************************************************************/
+/*               NAVBAR AND DROPDOWN MENU                    */
+/*************************************************************/
+
+/** START OF CODE I WROTE MYSELF */
+
+/* Styling the nav bar links to appear horizontally */
+#navigationLinks {
+  display: flex;
+}
+
+/* Styling the navbar links to have equal width */
+#navigationLinks a {
+  flex:1;
+}
+
+/* Styling the footer links */
+footer a {
+  display: block;
+  width:25%;
+  min-width: 100px;
+}
+
+/* Colouring the header/footer links */
+#navigationLinks a,
+footer a {
+  background-color:white;
+  border-color:firebrick;
+  color:firebrick;
+}
+
+/* Colouring the header/footer links
+ when the mouse hovers over them */
+#navigationLinks a:hover,
+footer a:hover {
+  background-color:firebrick;
+  border-color:white;
+  color:white;
+}
+
+/** END OF CODE I WROTE MYSELF */
+
+/** START OF CODE ADAPTED FROM 
+* https://www.youtube.com/watch?v=flItyHiDm7E */
+
+/* Hiding the dropdown navigation menu icon */
+#dropdownIcon {
+  display: none;
+}
+
+/* Displaying the dropdown navigation menu on smaller screens, */
+@media (max-width: 768px) {
+
+  /* Displaying the dropdown menu icon */
+  #dropdownIcon {
+    display:flex;
+    flex-direction: column;
+    cursor: pointer;
+  }
+
+  /* Styling the three lines in the dropdown menu icon */
+  #dropdownIcon div {
+    height: 5px;
+    width: 20px;
+    background-color: white;  
+    margin-bottom: 2px;
+  }
+
+  /* Hiding the navigation menu */
+  #navigationLinks {
+    display: none;
+  }
+
+  /* Displaying the navigation menu in its active state
+  * Displaying items in a vertical flex direction */
+  #navigationLinks.active {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    position:absolute;
+  }
+}
+
+/** END OF CODE ADAPTED FROM 
+* https://www.youtube.com/watch?v=flItyHiDm7E */
+
+/*************************************************************/
+/*                        TIMELINE                           */
+/*************************************************************/
+
+/** START OF CODE I WROTE MYSELF */
+
+/* Displaying a blue dashed border around 
+* the timeline section on the home page */
+#timelineHome {
+  border: 2px dashed blue;
+}
+
+/* styling the timeline year divs */
+.year {
+  background-color: darkblue;
+  color:white;
+  border-style:double;
+  border-color:white;
+}
+
+/* Colouring the year divs differently when 
+ * the class list includes active,
+ * to highlight the selected timeline year */
+.year.active {
+  background-color: white;
+  color:darkblue;
+  border-color: darkblue;
+}
+
+/* Styling the timeline event image */
+#eventImage img {
+  height: 400px; 
+  width:50%;          
+}
+
+/** END OF CODE I WROTE MYSELF */
+
+/*************************************************************/
+/*                       SPINNER ICON                        */
+/*************************************************************/
+
+/** START OF CODE I WROTE MYSELF */
+
+/* Styling the South Korea flag icon */
+#flag {
+  /* Setting a fixed width and height */
+  width: 50px;
+  height: 50px;
+
+  /* Setting the background imag to the 
+  * south korea flag image from the assets folder */
+  background-image: url("assets/spinner.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  /* Setting the border radius to 50%,
+  * to display a round icon */
+  border-radius: 50%;
+  border-style: solid;
+
+  /* Applyying the spinning animation */
+  /* Setting linear and infinite properties so
+  * the icon continuously spins at a fixed speed */
+  animation: flagSpin 5s linear infinite;
+}
+
+/* Spinning animation  */
+@keyframes flagSpin {
+  100% { transform: rotate(360deg); }
+}
+
+/** END OF CODE I WROTE MYSELF */
+
+/*************************************************************/
+/*                       HOME PAGE GRID                      */
+/*************************************************************/
+
+/* START OF CODE ADAPTED FROM 
+ * https://www.w3schools.com/css/css3_flexbox_responsive.asp */
+
+/* Styling the flexContainer class,
+* which is used in various pages to display content side by side */
+.flexContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+  padding:20px;
+  min-width:90%;
+}
+
+/* Media query for smaller screens.
+* Setting the flex direction of the flexContainer class to column,
+* so elements within appear vertically stacked instead of side by side */
+ @media (max-width: 768px) {
+  .flexContainer {
+    flex-direction: column;
+  }
+}
+
+/* Styling the description class (within the flex container)
+* to take up 2/3 of the width. */
+.description {
+  /* description class takes up 2/3 of width */
+  flex: 2;
+
+  /* setting a margin to give space between 
+  * the description div and the diagram div */
+  margin:20px;
+
+  /* styling the text in the description class */
+  text-align: justify;
+}
+
+/* Styling the diagram class (within the flex container)
+ * to take up 1/3 of the width */
+ .diagram {
+  flex: 1;
+}
+
+/* END OF CODE ADAPTED FROM 
+* https://www.w3schools.com/css/css3_flexbox_responsive.asp */
+
+/** START OF CODE I WROTE MYSELF */
+
+/* Note: the diagram and description classes are used 
+* within the flexContainer class on various pages to display
+* text and image content side by side. */
+
+/* Setting the width of the image within the diagram class to 100% */
+.diagram img {
+  width: 100%;
+}
+
+/* On the bcn page, setting flexContainer text colour to black
+* (as the bcn page flex container has a white background */
+#bcn-page .flexContainer{
+  color:black;
+}
+
+/* Styling the flexContainer on the home page,
+* and within the div displaying gaming achievements */
+#home .flexContainer,
+#gamingAchievements .flexContainer {
+  /* Setting a box shadow */
+  box-shadow: 10px 10px 10px black;
+
+  /* Setting the background colour to darkblue and text colour to white */
+  background-color: darkblue;
+  color:white;
+}
+
+/** END OF CODE I WROTE MYSELF */
+
+/*************************************************************/
+/*                      SECURITY PAGE                         */
+/*************************************************************/
+
+/** START OF CODE I WROTE MYSELF */
+
+/* Styling the cybersecurity page, 
+* to display a background image with a parallax scroll effect */
+.securityPage {
+  color:white;
+
+  /* Displaying the background image from the assets folder */
+  background-image: url('assets/cybersecurity.png'); 
+
+  /* Setting the background to fixed, so it does not scroll with the other content */
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Common styling for security page title div
+* and security events divs */
+.securityEvent,
+.securityTitle {
+  min-height:200px;
+  padding:20px;
+  text-align: justify;
+}
+
+/* Setting a responsive width for the security title div*/ 
+.securityTitle {
+  /* Setting the width so the div appears 
+  * to the left of the page, taking up 30% of the width */
+  width:30%;
+
+  /* Setting a minimum fixed width for smaller screens */
+  min-width: 200px;
+}
+
+/* Styling security event divs */
+.securityEvent{
+  /* Setting a bottom margin to give 
+  * vertical space between security event divs */
+  margin-bottom:200px;
+
+  background-color: darkblue;
+  box-shadow: 10px 10px 10px black;
+}
+
+/* Styling to highlight security event headings */
+.securityEvent h3{
+  border-style: double;
+  border-color:darkblue;
+  color:darkblue;
+  background-color:white;
+  border-width: thick;
+}
+
+/** END OF CODE I WROTE MYSELF */
+
+/*************************************************************/
+/*                      GAMING                               */
+/*************************************************************/
+
+/* START OF CODE INSPIRED FROM 
+* https://www.youtube.com/watch?v=gzXyRa7jwk4 */
+
+/* The scroll class container is used to wrap divs so they scroll horizontally.
+* This class is used in the timeline and gaming page, so dates/gaming events scroll horizontally*/
+.scroll {
+  /* Setting display to flex so elements are placed side by side */
+  display: flex;
+
+  /* Enabling scrolling along the x-axis */
+  overflow-x:scroll;
+  scroll-behavior: smooth;
+
+  /* Spacing elements */
+  justify-content: space-around;
+}
+
+/* Hiding the scrollbar display within sections,
+* so the scrollbar doesnt appear for the timeline years/gaming events */
+section ::-webkit-scrollbar {
+  display: none;
+}
+
+/* END OF CODE INSPIRED FROM 
+* https://www.youtube.com/watch?v=gzXyRa7jwk4 */

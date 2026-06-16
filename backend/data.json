@@ -1,0 +1,36 @@
+{
+  "timeline": {
+    "title": "Timeline",
+    "introduction": "Explore the major events in the evolution of the internet in South Korea in the 21st century!",
+    "events": [
+      { "year": "2000", "description": "Recognition of e-sports as a profession and formation of KeSPA (Korean e-sports association)." },
+      { "year": "2004", "description": "Introduction of broadband convergence network (BcN) projects." },
+      { "year": "2007", "description": "Release of internet protocol television (IPTV)" },
+      { "year": "2010", "description": "Rise in creation of mobile games and launch of 4G LTE networks. " },
+      { "year": "2013", "description": "Cyberattack on South Korea and creation of their “cyber policy department”" },
+      { "year": "2019", "description": "Launch of 5G" }
+    ]
+  },
+  "bcn":{
+    "title": "Broadband Convergence Networks",
+    "firstParagraph": "By 2004 South Korea was already a world leader in internet access. Having established its broadband infrastructure providing internet to as many as 70% of households. The next step that the country took in 2004 was introducing broadband convergence network (BcN) projects. Convergence of networks implies a single network delivering multiple services such as voice, data, video etc. hence, a network that provides multimedia access.",
+    "secondParagraph": "Internet protocol television (IPTV), launched in 2007 in South Korea, was an application of BcN as it converged internet and television. IPTV has gained significant market share since. 2010 saw the emergence of next generation networks (NGN) in the form of 4G LTE networks. South Korea was among the first countries to adopt this network that converged mobile services and broadband and was later the first to launch 5G in 2019. Smart cities are prevalent in South Korea where infrastructure, information technology, communication technology etc. are converged to make the city more competitive, sustainable and lively. Songdo is an example of a smart city. In today’s world, South Korea still holds its position for having highly competitive and progressive internet infrastructure. Having converged broadband internet, telephony, television, cloud computing etc. creating the highest speeds and quality and pioneering new technology."
+  },
+
+  "security": {
+    "title": "Cybersecurity",
+    "introduction": "Since South Korea was a leader in internet technology it was also a target to cyber threats such as the cyberattack of 2013. The government intervened to counter such threats, leading to advancement in their internet cybersecurity. ",
+    "events": [
+      { "title": "2013 Cyberattack", "description": "On 20 March 2013, South Korea became the target of a major cyberattack that affected important banks (Shinhan and Nonghyup), main broadcasters and government websites. There was disruption in the financial sector as many residents had trouble accessing their cash. The attack brought around 30,000 computers to a standstill. It was said that “skulls” appeared on some computer screens. The banks took two days to recover from the attack while broadcasters took longer. South Korea suffered an estimated economic loss of around $750 million. The attack was a result of malware named “Dark Seoul” that wiped the “Master Boot Record” and other files. It is not certain who caused the cyberattack." },
+      { "title": "Cybersecurity development", "description": "In the same year (2013), the South Korean government formed a new department called the “Cyber Policy Department” to help evade and counter such threats. Along with this the government increased their cybersecurity budget by twofold and announced to train 5,000 cyber security experts. This is the cost they had to pay for being a world leader in internet technology. Furthermore, in such an interconnected world, cyber attacks may also be a form of offense used by another country. Hence, cybersecurity is a vital form of defense." }
+    ]
+  },
+
+  "gaming": {
+    "title": "Gaming",
+    "introduction": "South Korea has been a hub for global esports. High speed broadband internet, government support and gaming enthusiasm among citizens has created an environment for this industry to flourish.",
+    "gamingCulture": { "title": "Gaming Culture", "description": "South Korea was among the first countries to recognize esports as a profession in the year 2000. Korea e-sports association (KeSPA), a government organization to manage esports in the country, was also founded in the same year. The country has hosted multiple global esports competitions such as the league of legends. Moreover, internet cafes known as “PC bangs” have been a common feature in South Korea in the 21st century." },
+    "gameDevelopment": { "title": "Game Development", "description": "Massive multiplayer online role playing games (MMORPGs) are network based virtual environments where users interact with each other in the story line. South Korea’s internet technology and infrastructure with high speed internet and powerful servers allowed it to become a competitive game developer creating some of the most popular and enduring games including MMORPGs such as MapleStory, Lineage etc. Around 2010 when mobile phones became ubiquitous, South Korea launched multiple mobile games. Even today South Korea is investing in artificial intelligence and virtual reality to maintain its competitive position in this industry." }
+  }
+
+}

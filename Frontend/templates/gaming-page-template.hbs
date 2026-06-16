@@ -1,0 +1,71 @@
+{{!-- START OF CODE I WROTE MYSELF --}}
+
+<section id="gamingPage">
+  <h2>{{title}}</h2>
+  <p>{{introduction}}</p>
+
+{{!-- END OF CODE I WROTE MYSELF --}}
+
+{{!-- START OF CODE DIV STRUCTURE INSPIRED FROM
+!-- https://www.youtube.com/watch?v=gzXyRa7jwk4 --}}
+
+  {{!-- Wrapping gaming achievements, next/back buttons within 
+    !-- flexContainer to place them horizontally --}}
+  <div class="flexContainer">
+
+    {{!-- Displaying the back button --}}
+    <button id="gamingBackButton">Back</button>
+
+     {{!-- Wrapping the gaming achievements within 'scroll', 
+    !-- so they can scroll horizontally when the buttons are pressed--}}
+    <div class="scroll" id = "gamingAchievements">
+
+{{!-- END OF CODE DIV STRUCTURE INSPIRED FROM
+!-- https://www.youtube.com/watch?v=gzXyRa7jwk4 --}}
+
+{{!-- START OF CODE I WROTE MYSELF --}}
+
+        {{!-- Wrapping the gaming achievement description and diagram
+          !-- within flexContainer, so they appear side by side --}}
+        <div class="flexContainer">
+
+          {{!-- Displaying the gaming event title and description from the JSON gaming data --}}
+          <div class="description">
+            <h3>{{gamingCulture.title}}</h3>
+            <p>{{gamingCulture.description}}</p>
+          </div>
+
+          {{!-- Displaying the gaming event image within the diagram class div --}}
+          <div class="diagram">
+            {{!-- Displaying the image from the assets folder --}}
+            <img src="assets/gamingStatistic1.png" alt="Esports players per country">
+          </div>
+
+        </div>
+        <div class="flexContainer">
+
+          {{!-- Displaying the gaming event title and description from the JSON gaming data --}}
+          <div class="description">
+            <h3>{{gameDevelopment.title}}</h3>
+            <p>{{gameDevelopment.description}}</p>
+          </div>
+
+          {{!-- Displaying the gaming event image within the diagram class div --}}
+          <div class="diagram">
+            {{!-- Displaying the image from the assets folder --}}
+            <img src="assets/gamingStatistic2.png" alt="Gaming market revenue per country">
+
+          </div>
+
+        </div>
+    </div>
+
+    {{!-- Displaying the next button --}}
+    <button id="gamingNextButton">Next</button>
+
+  </div>
+  
+</section>
+
+{{!-- END OF CODE I WROTE MYSELF --}}
+

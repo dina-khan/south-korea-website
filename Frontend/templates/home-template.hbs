@@ -1,0 +1,83 @@
+{{!-- START OF CODE I WROTE MYSELF --}}
+<section id = "home">
+
+  <b>South Korea is a country that has invested heavily in internet technology and infrastructure gaining a highly competitive position in this regard globally. Further, you will find the history of the internet in South Korea in the 21st century. Insights into three important areas during this time outline the evolution of the internet; broadband convergence networks, cybersecurity and gaming culture in South Korea. </b><br><br>
+  {{!-- Container displaying bcn information, learn more link and image.
+    !-- Wrapping the information within flexContainer so the 
+    !-- image and text content appear side by side --}}
+  <div class="flexContainer">
+
+    {{!-- Wrapping the text content within description class div,
+      !-- to apply styling so it takes up 2/3 of the width --}}
+    <div class="description">
+      <h2>Broadband Convergence Networks</h2>
+      <p>South Korea's introduction of broadband convergence networks and the following evolution of internet technology </p><br><br><br>
+
+      {{!-- Learn more link --}}
+      <a href="#" id="learnMoreBCN">Learn more about BCN &#8594;</a>
+    </div>
+
+    {{!-- Wrapping the image within diagram class div,
+      !-- to apply styling so it takes up 1/3 of the width --}}
+    <div class="diagram">
+        {{!-- Displaying the image from the assets folder --}}
+      <img src="assets/bcn.jpg" alt="illustration of BCN convergence">
+    </div>
+
+  </div>
+
+  {{!-- Container displaying cybersecurity information, learn more link and image.
+    !-- Wrapping the information within flexContainer so the 
+    !-- image and text content appear side by side --}}
+  <div class="flexContainer">
+
+    {{!-- Wrapping the image within diagram class div,
+      !-- to apply styling so it takes up 1/3 of the width --}}
+    <div class="diagram">
+        {{!-- Displaying the image from the assets folder --}}
+      <img src="assets/cybersecurityLink.png" alt="Cybersecurity Lock">
+    </div>
+
+    {{!-- Wrapping the text content within description class div,
+      !-- to apply styling so it takes up 2/3 of the width --}}
+    <div class="description">
+      <h2>Cybersecurity</h2>
+      <p>The 2013 cyberattack on South Korea and measures taken by the government to strengthen cybersecurity.</p><br><br><br>
+
+      {{!-- Learn more link --}}
+      <a href="#" id="learnMoreSecurity">Learn More &#8594;</a>
+    </div>
+  </div>
+
+  {{!-- Container displaying gaming information, learn more link and image.
+    !-- Wrapping the information within flexContainer so the 
+    !-- image and text content appear side by side --}}
+  <div class="flexContainer">
+
+    {{!-- Wrapping the text content within description class div,
+      !-- to apply styling so it takes up 2/3 of the width --}}
+    <div class="description">
+      <h2>Gaming culture</h2>
+      <p>South Korea's competitive position in global e-sports due to their advanced internet infrastructure and gaming enthusiasm</p><br><br><br>
+
+      {{!-- Learn more link --}}
+      <a href="#" id="learnMoreGaming">Learn More &#8594;</a>
+    </div>
+
+    {{!-- Wrapping the image within diagram class div,
+      !-- to apply styling so it takes up 1/3 of the width --}}
+    <div class="diagram">
+      {{!-- Displaying the image from the assets folder --}}
+      <img src="assets/gamingLink.jpg" alt="League of legends stadium">
+    </div>
+  </div>
+
+  <hr>
+
+  {{!-- The timeline handlebars template with the timeline JSON data
+    !-- will be displayed within this div.  --}}
+  <div id="timelineHome"></div>
+
+</section>
+
+{{!-- END OF CODE I WROTE MYSELF --}}

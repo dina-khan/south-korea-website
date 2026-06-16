@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>South Korea Internet History</title>
+  <!-- Linking styelesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Script for Handlebars Library -->
+  <script src="lib/handlebars.min-v4.7.8.js"></script>
+</head>
+
+<!-- START OF CODE I WROTE MYSELF -->
+
+<body>
+  
+  <header>
+    <!-- This div displays the spinning south korea 
+     !- flag animation at the top left of the page -->
+    <div id="flag"></div>
+
+    <!-- Heading -->
+    <h1>South Korea Internet History</h1>
+
+<!-- END OF CODE I WROTE MYSELF -->
+
+<!-- START OF CODE TAKEN FROM 
+  !- https://www.youtube.com/watch?v=flItyHiDm7E -->
+
+    <!-- Navigation bar -->
+    <nav>
+      <!-- Displaying the dropdown menu icon.
+       !- The three divs within display the three bars -->
+      <div id="dropdownIcon">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <!-- Displaying page links within navigationLinks container -->
+      <div id="navigationLinks">
+        <!-- Home page link with symbol -->
+        <a href="#" id="homeLink">&#x2302; Home</a>
+        <!-- BCN page link with symbol -->
+        <a href="#" id="bcnLink">&#9729; BCN</a>
+        <!-- Cybersecurity page link with symbol -->
+        <a href="#" id="cybersecurityLink">&#x1F511; Security</a>
+        <!-- Gaming page link with symbol -->
+        <a href="#" id="gamingLink">&#x1F5A5; Gaming</a>
+      </div>
+    </nav>
+
+<!-- END OF CODE TAKEN FROM 
+  !- https://www.youtube.com/watch?v=flItyHiDm7E -->
+
+  </header>  
+
+<!-- START OF CODE I WROTE MYSELF -->
+
+  <!-- The selected Handlebars page template (home/bcn/cybersecurity/gaming)
+    !- will be displayed within this div, with relevant JSON data inserted -->
+  <div id="content"></div>
+
+  <!-- Displaying page links again within the footer -->
+  <footer>
+      <!-- Home page link with symbol -->
+      <a href="#" id="homeLinkFooter">&#x2302; Home</a>
+      <!-- BCN page link with symbol -->
+      <a href="#" id="bcnLinkFooter">&#9729; BCN</a>
+      <!-- Cybersecurity page link with symbol -->
+      <a href="#" id="cybersecurityLinkFooter">&#x1F511; Security</a>
+      <!-- Gaming page link with symbol -->
+      <a href="#" id="gamingLinkFooter">&#x1F5A5; Gaming</a>
+  </footer>
+
+  <!-- Attaching script.js -->
+  <script src="script.js"></script>
+</body>
+
+<!-- END OF CODE I WROTE MYSELF -->
+
+</html>
+
+

@@ -1,0 +1,37 @@
+{{!-- START OF CODE I WROTE MYSELF --}}
+
+{{!-- the class securityPage applies styling to 
+  !-- achieve the background parallax scrolling effect --}}
+<section class = "securityPage">
+
+  {{!-- Wrapping the page title and introduction 
+    !-- in the class securityTitle for styling --}}
+  <div class="securityTitle">
+        {{!-- Displaying the title of the page from the JSON cybersecurity data  --}}
+        <h2>{{title}}</h2>
+
+        {{!-- Displaying the introduction of the page from the JSON cybersecurity data  --}}
+        <p>{{introduction}}</p>
+  </div>
+
+  {{!-- Iterating over each cybersecurity event from the JSON cybersecurity data
+    !-- to display the title and description for each --}}
+  {{#each events}}
+
+    {{!-- Wrapping the title and description 
+      !-- in the class securityEvent for styling --}}
+    <div class="securityEvent">
+
+        {{!-- Displaying the event title --}}
+        <h2>{{this.title}}</h2>
+
+        {{!-- Displaying the event description --}}
+        <p>{{this.description}}</p>
+
+    </div>
+
+  {{/each}}
+
+</section>
+
+{{!-- END OF CODE I WROTE MYSELF --}}

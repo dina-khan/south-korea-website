@@ -1,0 +1,35 @@
+{{!-- START OF CODE I WROTE MYSELF --}}
+
+<section id="bcn-page">
+
+  {{!-- Wrapping the bcn page text content and image
+    !-- within flexContainer, so they appear side by side --}}
+  <div class = "flexContainer">
+
+    {{!-- Wrapping the text content within the class description to apply styling --}}
+    <div class="description">
+
+      {{!-- Displaying the page title from the JSON bcn data --}}
+      <h2>{{title}}</h2>
+
+      {{!-- Displaying the first paragraph text content from the JSON bcn data --}}
+      <p>{{firstParagraph}}</p>
+
+      {{!-- Displaying the second paragraph text content from the JSON bcn data --}}
+      <p>{{secondParagraph}}</p>
+
+    </div>
+
+    {{!-- Wrapping the image within the class diagram to apply styling --}}
+    <div class="diagram">
+
+      {{!-- Displaying the image from the assets folder --}}
+      <img height= "400" src="assets/bcn.jpg" alt="illustration of BCN convergence">
+
+    </div>
+
+  </div>
+  
+</section>
+
+{{!-- END OF CODE I WROTE MYSELF --}}
